@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <EditText
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:id="@+id/edit"
+    android:hint="Answer:"
+    android:textSize="30sp"
+    />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:orientation="horizontal"
+        android:id="@+id/layout2"
+        >
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/equal"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:text="="
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/clear_text"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:text="C"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/nine_b"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:text="9"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/add"
+            android:layout_marginTop="40dp"
+            android:layout_marginLeft="10dp"
+            android:text="+"
+            android:textSize="50sp"
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:orientation="horizontal"
+        android:id="@+id/layout3">
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/six_b"
+            android:layout_marginLeft="10dp"
+            android:text="6"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/seven_b"
+            android:layout_marginLeft="10dp"
+            android:text="7"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/eight_b"
+            android:layout_marginLeft="10dp"
+            android:text="8"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/sub"
+            android:layout_marginLeft="10dp"
+            android:text="-"
+            android:textSize="50sp"
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:orientation="horizontal"
+        android:id="@+id/layout4">
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/five_b"
+            android:layout_marginLeft="10dp"
+            android:text="5"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/four_b"
+            android:layout_marginLeft="10dp"
+            android:text="4"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/three_b"
+            android:layout_marginLeft="10dp"
+            android:text="3"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/mul"
+            android:layout_marginLeft="10dp"
+            android:text="X"
+            android:textSize="50sp"
+            />
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:orientation="horizontal"
+        android:id="@+id/layout5">
+
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/zero_b"
+            android:layout_marginLeft="10dp"
+            android:text="6"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/one_b"
+            android:layout_marginLeft="10dp"
+            android:text="1"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/two_b"
+            android:layout_marginLeft="10dp"
+            android:text="2"
+            android:textSize="50sp"
+            />
+        <Button
+            android:layout_width="90dp"
+            android:layout_height="100dp"
+            android:id="@+id/div"
+            android:layout_marginLeft="10dp"
+            android:text="/"
+            android:textSize="50sp"
+            />
+
+
+    </LinearLayout>
+
+</LinearLayout>
